@@ -1,6 +1,7 @@
 <html>
 <body>
-<!--StartFragment--><h1>Header und Navigation im React-Frontend</h1><p>Diese Seite dient als Grundlage zu späterem Bearbeitung von Header sowie Navigationsbar.</p><h2>Aufgaben der Dateien</h2><div><div><div>
+<!--StartFragment--><h1>Header und Navigation im React-Frontend</h1><p>Diese Seite dient als Grundlage zu späterer Bearbeitung von Header sowie Navigationsbar.
+</p><h2>Aufgaben der Dateien</h2><div><div><div>
 
 Datei | Aufgabe
 -- | --
