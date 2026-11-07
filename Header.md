@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><h1>Header und Navigation im React-Frontend</h1><p>Diese Seite dokumentiert den Aufbau des Headers und der Navigationsleiste von Modeapp mit React, TypeScript und Vite. Grundlage sind die erarbeiteten Codeausschnitte und die zuletzt angegebenen Dateipfade. Die Links enthalten derzeit Platzhalter; ein Routing zu Unterseiten ist noch nicht eingerichtet.</p><h2>Aufgaben der Dateien</h2><div><div><div>
+<!--StartFragment--><h1>Header und Navigation im React-Frontend</h1><p>Diese Seite dient als Grundlage zu späterem Bearbeitung von Header sowie Navigationsbar.</p><h2>Aufgaben der Dateien</h2><div><div><div>
 
 Datei | Aufgabe
 -- | --
