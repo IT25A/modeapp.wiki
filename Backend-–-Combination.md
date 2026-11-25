@@ -1,6 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><h1><span>Backend – Combination</span></h1><h2><span>1. Ziel der Implementierung</span></h2><p><span>Das Combination-Modul ermöglicht es Nutzern, bereits gespeicherte Kleidungsstücke zu Outfits zusammenzustellen und diese dauerhaft in einer Datenbank zu speichern.</span></p><p><span>Folgende Funktionen werden unterstützt:</span></p><ul><li><p><span>Kombination erstellen</span></p></li><li><p><span>Alle Kombinationen eines Nutzers abrufen</span></p></li><li><p><span>Einzelne Kombination abrufen</span></p></li><li><p><span>Kombination bearbeiten</span></p></li><li><p><span>Kombination löschen</span></p></li></ul><p><span>Die Implementierung orientiert sich an der bestehenden Architektur des Item-Moduls.</span></p><h2><span>2. Verwendete Technologien</span></h2>
+
 Technologie | Verwendung
 -- | --
 Java | Programmiersprache des Backends
