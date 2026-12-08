@@ -1,0 +1,12 @@
+# Themenübersicht
+## Fragen und Themen nächste Besprechung
+### Info: Ordnerstruktur
+Zur besseren Übersicht habe ich verschiedene Ordner angelegt. So kann man klar trennen was wo liegt und jeder findet sich in unserem Repo zurecht
+
+### Info: Konstanten
+Ich habe einen Ordner für Konstanten angelegt. Da sind bis jetzt nur Infos zu Items drin, aber es wäre tolll wenn du die mitnutzt, dann können wir bei Ändereungen in den Werten einfach Anpassungen in der einen Datei machen, statt ewig zu suchen, wo wir die Attribute noch hardgecodet haben xD
+
+### Frage: Soll ich mich um einheitliche css kümmern? Dann haben wir ein konsistentes Layout mit einheitlichen Farben und Formen, du hättest natürlich trotzdem Veto-Recht, falls dir was nicht gefällt ;)
+
+## Beantwortete Fragen und Themen
+
