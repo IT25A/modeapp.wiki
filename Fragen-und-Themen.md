@@ -8,5 +8,8 @@ Ich habe einen Ordner für Konstanten angelegt. Da sind bis jetzt nur Infos zu I
 
 ### Frage: Soll ich mich um einheitliche css kümmern? Dann haben wir ein konsistentes Layout mit einheitlichen Farben und Formen, du hättest natürlich trotzdem Veto-Recht, falls dir was nicht gefällt ;)
 
+### Frage: Wollen wir github Issues verwenden um besser zu sehen, wer was macht und damit wir nichts doppelt machen? Dann hätten wir alles in einem Tool und wüssten genau was fertig bzw noch offen ist...
+
+
 ## Beantwortete Fragen und Themen
 
