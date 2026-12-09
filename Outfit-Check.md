@@ -9,7 +9,20 @@ Bewertung | Bedeutung
  Mutiger Farbmix | Einige Farben könnten weniger harmonisch wirken.
  Style-Tipp | Empfehlung zur Verbesserung der Farbkombination.
  Unvollständige Bewertung | Es sind nicht genügend Farbinformationen vorhanden.
+<html>
+<body>
+<!--StartFragment--><h2 data-pm-slice="1 3 []"><span>Technische Umsetzung</span></h2>
 
+Datei | Verantwortlichkeit
+-- | --
+constants/itemOptions.ts | Definition der verfügbaren Farben
+constants/colorRules.ts | Normalisierung der Farben und Prüfung der Farbkompatibilität
+components/OutfitCheck.tsx | Wiederverwendbare React-Komponente zur Darstellung der Bewertung
+pages/SavedCombinations.tsx | Integration des Outfit Checks in die gespeicherten Kombinationen
+
+<!--EndFragment-->
+</body>
+</html>
 <p><span>Die Bewertung erfolgt clientseitig mit React und TypeScript. 
 </span></p><h2><span>Gestaltungsentscheidung</span></h2><p><span>Der Outfit Check dient ausschließlich als Empfehlung. Das Speichern und Bearbeiten von Kombinationen wird durch eine negative Farbbewertung nicht eingeschränkt!</span></p><p><strong><span></p><!--EndFragment-->
 </body>
