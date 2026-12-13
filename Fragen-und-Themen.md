@@ -1,5 +1,14 @@
 # Themenübersicht
 ## Fragen und Themen nächste Besprechung
+### zu Thema Dokumentationals Markdown oder AsciiDoc im Repository--> 
+1. wie machen wir das ? unterordner in welchen Directory ?
+1.  was würden wir gerne erklären? Funktionsweise der Funktion oder ehe nur zusammensetzung der Funktionen und wie sie sich interagieren ? zb kombi function : was es tut oder schema zu verlauf bis kombi gespeichert wird ? 
+1. hast du es schon gemacht ? hast du Beispiel wie es ungefähre aussehen soll ?
+
+### zu Thema Wissenschaftlicher Arbeit
+1. können wir BITTE word nutzen? 
+1. Struktur? wir sollten erklären wie Code mit Frames umgeht und welche Nutzung bzw Erleichterung hat Frames gebracht ?
+1. erklärt jeder sein Code zb wie Frames in itemes etc integriert sind?  
 
 
 ## Beantwortete Fragen und Themen
