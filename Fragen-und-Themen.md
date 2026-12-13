@@ -11,7 +11,8 @@
 1. Struktur? wir sollten erklären wie Code mit Frames umgeht und welche Nutzung bzw Erleichterung hat Frames gebracht ?
 1. erklärt jeder sein Code zb wie Frames in itemes etc integriert sind?  
 
-
+### Wiki in Github
+inwiefern weiter hier dokumetiern? es wird dann dasselbe hier übertragen aus der Repo? 
 ## Beantwortete Fragen und Themen
 
 ### Frage: CSS
