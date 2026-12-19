@@ -4,9 +4,11 @@
 
 Messung | Ergebnis
 -- | --
-Erfolgreiche Unit-Tests | 23
-Line-Coverage des Backends | 39 %
-Line-Coverage des Combination-Packages | 87 %
+Methoden-Coverage des Combination-Packages | 75 %
+Methoden-Coverage des CombinationService | 90 %
+Line-Coverage des Combination-Packages | 79 %
+Line-Coverage des CombinationService | 86 %
+
 
 <p><span>Die geforderte Mindestabdeckung von 30 % wurde beim bisherigen Backend-Testlauf überschritten.
 </span></p><!--EndFragment-->
