@@ -10,7 +10,6 @@ Line-Coverage des Combination-Packages | 79 %
 Line-Coverage des CombinationService | 86 %
 
 
-<p><span>Die geforderte Mindestabdeckung von 30 % wurde beim bisherigen Backend-Testlauf überschritten.
 </span></p><!--EndFragment-->
 </body>
 </html>
