@@ -1,22 +1,70 @@
-# Unterseite: Spiegel
+# Digitaler Spiegel
 
-## Funktionalität
+## 1. Überblick
 
-Der virtuelle Spiegel ermöglicht es Benutzern, ihre Kleidung direkt über die Kamera ihres Endgeräts zu betrachten.
+Der digitale Spiegel ermöglicht es Benutzern, ihre Kamera innerhalb der Webanwendung zu öffnen und ihr Outfit über eine Live-Videoansicht zu betrachten.
 
-- Kamera öffnen und schließen
-- Kamerabild in Echtzeit anzeigen
-- Horizontale Spiegelung des Kamerabildes
-- Automatische Deaktivierung der Kamera beim Verlassen der Unterseite
+Zusätzlich werden zufällig ausgewählte Zitate angezeigt.
 
-## Technische Umsetzung
+## 2. Beteiligte Dateien
 
-Die Kamera wird über die browserseitige MediaDevices API (`getUserMedia()`) angesprochen.
+| Datei | Verantwortlichkeit |
+|---|---|
+| `spiegel.tsx` | Kamerasteuerung, Videoanzeige und Anzeige der Zitate |
+| `_spiegel.scss` | Gestaltung der Spiegel-Seite |
+| `quotes.json` | Speicherung der verfügbaren Zitate |
+| `App.tsx` | Einbindung der Spiegel-Seite |
+| `Header.tsx` | Navigation zur Spiegel-Seite |
 
-Für die Verwaltung des Kamerastreams werden die React-Hooks `useRef`, `useState` und `useEffect` verwendet.
+## 3. Frontend – spiegel.tsx
 
-Durch die CSS-Eigenschaft `transform: scaleX(-1)` wird das Kamerabild horizontal gespiegelt, um das Verhalten eines echten Spiegels nachzubilden.
+Die Implementierung verwendet verschiedene React-Hooks zur Verwaltung der Kamera und der Benutzeroberfläche.
 
-## Datenschutz
+| React-Hook | Verwendung |
+|---|---|
+| `useState()` | Verwaltung des Kamerastatus, der Fehlermeldungen und des aktuellen Zitats |
+| `useRef()` | Referenz auf das Videoelement und den MediaStream |
+| `useEffect()` | Laden eines Zitats und Beenden des Kamerastreams beim Verlassen der Seite |
 
-Die Kameraverarbeitung erfolgt lokal im Browser. Es werden keine Aufnahmen gespeichert oder an das Backend übertragen.
+### Wichtige Funktionen
+
+| Funktion | Beschreibung |
+|---|---|
+| `kameraOeffnen()` | Fordert den Kamerazugriff an und startet die Live-Videoübertragung. |
+| `kameraSchliessen()` | Beendet den Kamerastream und gibt die Kamera frei. |
+| `loadQuote()` | Lädt die JSON-Datei und wählt ein zufälliges Zitat aus. |
+
+## 4. Kamerazugriff
+
+Der Kamerazugriff erfolgt über die MediaDevices-API des Browsers:
+
+```typescript
+navigator.mediaDevices.getUserMedia({
+    video: true,
+    audio: false
+});
+```
+
+Nach erfolgreicher Freigabe wird der MediaStream dem HTML-Videoelement zugewiesen.
+
+Der Kamerastatus wird über drei Zustände verwaltet:
+
+- `aus`
+- `startet`
+- `an`
+
+Falls der Kamerazugriff verweigert wird, erscheint eine Fehlermeldung.
+
+## 5. Anzeige der Zitate
+
+Die Zitate werden aus der Datei `public/data/quotes.json` mithilfe von `fetch()` geladen.
+
+Anschließend wird über `Math.random()` ein zufälliges Zitat ausgewählt und angezeigt.
+
+## 6. Architekturentscheidung
+
+Die Kamerafunktion wird vollständig im Frontend umgesetzt. Eine Kommunikation mit dem Spring-Boot-Backend oder der Datenbank ist dafür nicht erforderlich.
+
+Die Kamerabilder werden weder an das Backend übertragen noch dauerhaft gespeichert.
+
+Beim Schließen der Kamera oder Verlassen der Seite werden die MediaStream-Tracks beendet, damit die Kamera nicht unnötig aktiv bleibt.
