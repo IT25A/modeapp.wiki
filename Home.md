@@ -22,9 +22,9 @@ Die folgenden Seiten dokumentieren die Erstellung, Verwaltung und automatische G
 
 - [Eigene Kombination erstellen](Eigene-Kombination-erstellen)
 - [Gespeicherte Kombinationen](Gespeicherte-Kombinationen)
-- [Automatische Outfit-Vorschläge](Automatische-Outfit-Vorschläge)
-- [Backend-Architektur – Kombinationsverwaltung](Backend-Architektur-–-Kombinationsverwaltung)
-- [Automatisierte Backend-Tests](Automatisierte-Backend-Tests)
+- [Automatische Outfit-Vorschläge](https://github.com/IT25A/modeapp/wiki/Outfit%E2%80%90Vorschl%C3%A4ge)
+- [Backend-Architektur – Kombinationsverwaltung](https://github.com/IT25A/modeapp/wiki/Combination-Backend%E2%80%90Architektur)
+- [Automatisierte Backend-Tests](https://github.com/IT25A/modeapp/wiki/Combination-Automatisierte-Backend%E2%80%90Tests)
 
 ## 4. Weitere Funktionen
 
