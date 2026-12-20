@@ -28,7 +28,7 @@ Die folgenden Seiten dokumentieren die Erstellung, Verwaltung und automatische G
 
 ## 4. Weitere Funktionen
 
-- [Digitaler Spiegel](Digitaler-Spiegel) – Live-Kameraansicht und zufällige Zitate
+- [Digitaler Spiegel](https://github.com/IT25A/modeapp/wiki/Spiegel) – Live-Kameraansicht und zufällige Zitate
 
 ## Grundidee
 
