@@ -71,6 +71,7 @@ Die Endpunkte für Kombinationen sind auf den bestehenden Seiten dokumentiert:
 - [Eigene Kombination erstellen](Eigene-Kombination-erstellen)
 - [Gespeicherte Kombinationen](Gespeicherte-Kombinationen)
 - [Automatische Outfit-Vorschläge](Automatische-Outfit-Vorschläge)
+- [[Combination Backend-Architektur]]
 
 ## 4. Übertragungsformate
 
