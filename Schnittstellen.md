@@ -69,8 +69,9 @@ Das Backend ermittelt den angemeldeten Benutzer über Spring Security und das ü
 Die Endpunkte für Kombinationen sind auf den bestehenden Seiten dokumentiert:
 
 - [Eigene Kombination erstellen](https://github.com/IT25A/modeapp/wiki/Eigene-Kombination-erstellen)
-- [Gespeicherte Kombinationen](Gespeicherte-Kombinationen)
-- [Automatische Outfit-Vorschläge](Automatische-Outfit-Vorschläge)
+- [Gespeicherte Kombinationen](https://github.com/IT25A/modeapp/wiki/Gespeicherte-Kombinationen)
+- [Automatische Outfit-Vorschläge](https://github.com/IT25A/modeapp/wiki/Outfit%E2%80%90Vorschl%C3%A4ge)
+- [Backend-combination](https://github.com/IT25A/modeapp/wiki/Combination-Backend%E2%80%90Architektur)
 
 ## 4. Übertragungsformate
 
