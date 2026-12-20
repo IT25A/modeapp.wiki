@@ -7,7 +7,7 @@ ModeApp ist eine Webanwendung zur digitalen Verwaltung des eigenen Kleiderschran
 
 - [Gesamtarchitektur](Gesamtarchitektur) – Aufbau der Anwendung und verwendete Technologien
 - [Schnittstellen](Schnittstellen) – REST-API und Kommunikation zwischen Frontend und Backend
-- [Frontend-Aufbau und Code-Style](Frontend-Aufbau-und-Code-Style) – Komponenten, Seiten und Entwicklungskonventionen
+- [Frontend-Aufbau und Code-Style](https://github.com/IT25A/modeapp/wiki/Frontend-Aufbau-und-Codestyle) – Komponenten, Seiten und Entwicklungskonventionen
 
 ## 2. Features
 
